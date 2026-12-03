@@ -4,12 +4,12 @@
 [![SQL](https://img.shields.io/badge/SQL-Snowflake-29B5E8?logo=snowflake&logoColor=white)](02_sql_snowflake/)
 [![Notebooks](https://img.shields.io/badge/Notebooks-Databricks%20%2F%20Jupyter-FF3621?logo=databricks&logoColor=white)](03_python_notebooks/)
 [![Power BI](https://img.shields.io/badge/BI-Power%20BI-F2C811?logo=powerbi&logoColor=black)](04_powerbi_dashboard/Banking_Dataset_Dashboard.pdf)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://banking-analytics-application-hks.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://harsh-banking-analytics-platform.streamlit.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An end-to-end banking data analytics portfolio project spanning **Snowflake SQL auditing & cleaning**, **Python exploratory, diagnostic, and predictive modeling**, **Power BI executive reporting**, and a **9-page live interactive Streamlit application** across a **1,260,500-row** relational retail/commercial banking dataset.
 
-Live Streamlit Demo: **[banking-analytics-application-hks.streamlit.app](https://banking-analytics-application-hks.streamlit.app/)**
+Live Streamlit Demo: **[harsh-banking-analytics-platform.streamlit.app](https://harsh-banking-analytics-platform.streamlit.app)**
 
 ---
 

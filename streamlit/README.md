@@ -1,6 +1,6 @@
 # 🏦 PRP Project 2 — Banking Analytics Platform
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://banking-analytics-application-hks.streamlit.app/)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://harsh-banking-analytics-platform.streamlit.app)
 [![Python](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](../LICENSE)
 
@@ -8,7 +8,7 @@
 branch performance for a synthetic 1.26M-row retail/commercial banking dataset — built as a
 data-analyst internship capstone and deployed as an interactive Streamlit application.
 
-🔗 **Live app:** [banking-analytics-application-hks.streamlit.app](https://banking-analytics-application-hks.streamlit.app/)
+🔗 **Live app:** [harsh-banking-analytics-platform.streamlit.app](https://harsh-banking-analytics-platform.streamlit.app)
 
 ---
 
